@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cascade Check · prescribing cascade review aid</title>
+  <meta name="description" content="Cascade Check finds medicines that may have been started to treat the side effects of other medicines. Synthetic patients; a review aid, not medical advice.">
+  <meta name="color-scheme" content="light">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#findings-h">Skip to findings</a>
+
+  <!-- Icon sprite: decorative only; every icon is paired with text. -->
+  <svg xmlns="http://www.w3.org/2000/svg" class="sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-logo" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.5" cy="8" r="3.5"/><circle cx="16" cy="16" r="3.5"/><circle cx="25.5" cy="24" r="3.5"/><path d="M9.2 10.3l4.1 3.4M18.7 18.3l4.1 3.4"/></g></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5L2.5 20h19z"/><path d="M12 10v4.5"/><circle cx="12" cy="17.3" r=".6" fill="currentColor"/></g></symbol>
+    <symbol id="i-help" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.6 9.3a2.5 2.5 0 1 1 3.4 2.3c-.7.3-1 .9-1 1.6v.6"/><circle cx="12" cy="17" r=".6" fill="currentColor"/></g></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></g></symbol>
+    <symbol id="i-loop" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11a8 8 0 0 1 14-5.3L20 8"/><path d="M20 3.5V8h-4.5"/><path d="M20 13a8 8 0 0 1-14 5.3L4 16"/><path d="M4 20.5V16h4.5"/></g></symbol>
+    <symbol id="i-chain" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="4.5" cy="12" r="2.5"/><circle cx="19.5" cy="12" r="2.5"/><path d="M7 12h9.5M13.5 9l3 3-3 3"/></g></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></g></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/></g></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></g></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"/></g></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v6"/><circle cx="12" cy="7.6" r=".6" fill="currentColor"/></g></symbol>
+    <symbol id="i-disk" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h11l4 4v13a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1z"/><path d="M8 3v5h7V3M7 21v-7h10v7"/></g></symbol>
+    <symbol id="i-reset" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 1 0 2.3-5.6L4 8.6"/><path d="M4 4v4.6h4.6"/></g></symbol>
+    <symbol id="i-flask" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6M10 3v6l-5.5 9.5A1.7 1.7 0 0 0 6 21h12a1.7 1.7 0 0 0 1.5-2.5L14 9V3"/><path d="M7.5 15h9"/></g></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></g></symbol>
+    <symbol id="i-slash" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M5.6 5.6l12.8 12.8"/></g></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/></g></symbol>
+    <symbol id="i-question" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/><path d="M10.2 8.6a1.9 1.9 0 1 1 2.6 1.8c-.5.2-.8.6-.8 1.1"/><circle cx="12" cy="13.4" r=".5" fill="currentColor"/></g></symbol>
+  </svg>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <svg class="logo" aria-hidden="true" focusable="false"><use href="#i-logo"/></svg>
+      <div>
+        <h1>Cascade Check</h1>
+        <p class="tagline">Finds medicines that may have been started to treat the side effects of other medicines, so you can ask the prescriber.</p>
+      </div>
+    </div>
+    <div class="banner" role="note">
+      <div class="wrap banner-inner">
+        <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-info"/></svg>
+        <p><strong>Synthetic patients</strong> · review aid for clinicians, not medical advice</p>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <p id="live" class="sr-only" aria-live="polite" aria-atomic="true"></p>
+    <div id="notice" class="notice-slot"></div>
+
+    <section class="picker" aria-labelledby="picker-h">
+      <h2 id="picker-h" class="eyebrow">Choose a synthetic patient</h2>
+      <ul id="patient-list" class="patient-list" aria-busy="true">
+        <li class="patient-skeleton" aria-hidden="true"></li>
+        <li class="patient-skeleton" aria-hidden="true"></li>
+        <li class="patient-skeleton" aria-hidden="true"></li>
+      </ul>
+
+      <details class="own-list" id="own-list">
+        <summary><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-plus"/></svg> Check your own list</summary>
+        <div class="own-list-body">
+          <p class="notice notice--warn own-warning" role="note">
+            <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-alert"/></svg>
+            <span><strong>Use made-up lists only — never real patient data.</strong> Stored locally in this app’s working copy; Reset removes it.</span>
+          </p>
+          <form id="own-form" class="own-form" novalidate>
+            <div class="own-row">
+              <div class="field">
+                <label for="own-name">Label for this list</label>
+                <input id="own-name" type="text" maxlength="60" value="My list" autocomplete="off" required>
+              </div>
+              <div class="field field-narrow">
+                <label for="own-age">Age <span class="optional">(optional)</span></label>
+                <input id="own-age" type="text" inputmode="numeric" pattern="[0-9]*" maxlength="3" autocomplete="off">
+              </div>
+            </div>
+            <div class="field">
+              <label for="own-meds">Medicines, one per line</label>
+              <p id="own-meds-help" class="field-help">Name, then an optional start date as <code>YYYY-MM-DD</code>. Up to 40 lines.</p>
+              <textarea id="own-meds" rows="6" spellcheck="false" aria-describedby="own-meds-help own-errors" placeholder="Norvasc 5 mg, 2025-03-04&#10;Lasix 20 mg, 2025-05-12&#10;Ditropan 5 mg, 2025-08-19"></textarea>
+            </div>
+            <div id="own-errors" class="own-errors" aria-live="polite"></div>
+            <div class="own-actions">
+              <button type="submit" class="btn btn-primary" id="own-submit">Check this list</button>
+              <button type="button" class="btn btn-secondary" id="own-example">Fill in the example</button>
+            </div>
+          </form>
+        </div>
+      </details>
+    </section>
+
+    <div id="patient-view" class="patient-view" aria-busy="true">
+      <div id="patient-head" class="patient-head"></div>
+
+      <div class="columns">
+        <div class="col col-left">
+          <section class="card meds" aria-labelledby="meds-h">
+            <div class="card-head">
+              <h3 id="meds-h">Medication list</h3>
+              <p class="card-sub">In the order they were started</p>
+            </div>
+            <ol id="med-list" class="med-list"></ol>
+          </section>
+
+        </div>
+
+        <div class="col col-right">
+          <section class="card findings" aria-labelledby="findings-h">
+            <div class="card-head">
+              <h3 id="findings-h" tabindex="-1">Findings</h3>
+            </div>
+            <div id="findings" class="findings-body"></div>
+          </section>
+
+          <section class="card questions" aria-labelledby="questions-h">
+            <div class="card-head card-head-row">
+              <div>
+                <h3 id="questions-h"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-question"/></svg> Questions for the prescriber</h3>
+                <p class="card-sub">Plain-language questions to raise. These are not recommendations to stop, start or change any medicine.</p>
+              </div>
+              <button type="button" class="btn btn-secondary" id="copy-questions">
+                <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-copy"/></svg> <span>Copy questions</span>
+              </button>
+            </div>
+            <div id="questions"></div>
+          </section>
+
+          <section class="card whatif" aria-labelledby="whatif-h">
+            <div class="card-head">
+              <h3 id="whatif-h"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-flask"/></svg> Before you prescribe</h3>
+              <p class="card-sub">Check a new medicine against this list first. Nothing is saved unless you choose to add it.</p>
+            </div>
+            <form id="whatif-form" class="whatif-form" novalidate>
+              <div class="field">
+                <label for="whatif-name">Medicine name</label>
+                <input id="whatif-name" name="entered_as" type="text" autocomplete="off" spellcheck="false" maxlength="120" required placeholder="e.g. a brand or generic name" aria-describedby="whatif-name-err">
+                <p id="whatif-name-err" class="field-error" hidden></p>
+              </div>
+              <div class="field">
+                <label for="whatif-date">Planned start date</label>
+                <input id="whatif-date" name="start" type="date">
+              </div>
+              <button type="submit" class="btn btn-primary" id="whatif-submit">Check this medicine</button>
+            </form>
+            <div id="whatif-result" class="whatif-result" aria-live="polite"></div>
+          </section>
+        </div>
+      </div>
+
+      <section class="card compare" aria-labelledby="compare-h">
+        <div class="card-head">
+          <h3 id="compare-h">How this compares</h3>
+          <p class="card-sub">Same patient, same knowledge graph, three ways of looking. Isn’t this just an interaction checker? No: order matters.</p>
+        </div>
+        <ol id="compare" class="tiles"></ol>
+      </section>
+
+      <section class="card under-hood" aria-labelledby="hood-h">
+        <div class="card-head">
+          <h3 id="hood-h">Under the hood</h3>
+          <p class="card-sub">Everything above is computed live from an embedded Relate graph store. The browser never sends Cypher.</p>
+        </div>
+
+        <details class="disclosure" id="query-disclosure">
+          <summary><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-code"/></svg> Show the graph queries</summary>
+          <div id="queries" class="disclosure-body"></div>
+        </details>
+
+        <div class="hood-actions">
+          <div class="hood-block">
+            <h4><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-disk"/></svg> Prove it’s on disk</h4>
+            <p>Closes the store, then a separate Python process opens the file from disk and re-reads this patient.</p>
+            <button type="button" class="btn btn-secondary" id="proof-btn">Run the disk check</button>
+          </div>
+          <div class="hood-block">
+            <h4><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-reset"/></svg> Reset demo data</h4>
+            <p>Restores every synthetic patient from the committed baseline store, undoing any edits.</p>
+            <button type="button" class="btn btn-secondary" id="reset-btn">Reset demo data…</button>
+          </div>
+        </div>
+        <div id="proof-result" class="proof-result" aria-live="polite"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap" id="footer"><p>Loading store details…</p></div>
+  </footer>
+
+  <dialog id="confirm-dialog" class="dialog" aria-labelledby="confirm-title" aria-describedby="confirm-body">
+    <form method="dialog">
+      <h2 id="confirm-title"></h2>
+      <p id="confirm-body"></p>
+      <div class="dialog-actions">
+        <button value="cancel" class="btn btn-secondary" id="confirm-cancel">Cancel</button>
+        <button value="ok" class="btn btn-danger" id="confirm-ok">Confirm</button>
+      </div>
+    </form>
+  </dialog>
+</body>
+</html>

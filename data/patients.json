@@ -1,0 +1,51 @@
+{
+  "_note": "SYNTHETIC patients written for this demo. Not real people, not derived from patient records. Medicines are entered the way a list arrives (brand names, doses, typos).",
+  "patients": [
+    {
+      "id": "P-MARGARET",
+      "name": "Margaret (synthetic)",
+      "age": 79,
+      "blurb": "Annual medication review. Eight medicines from three prescribers.",
+      "conditions": ["Hypertension", "Knee osteoarthritis", "Type 2 diabetes", "Overactive bladder", "Memory concerns"],
+      "meds": [
+        {"rx": "P-MARGARET-RX1", "entered_as": "Metformin 500 mg twice daily", "start": "2019-04-02"},
+        {"rx": "P-MARGARET-RX2", "entered_as": "Atorvastatin 20 mg", "start": "2020-09-14"},
+        {"rx": "P-MARGARET-RX3", "entered_as": "Ibuprofen 400 mg for knee pain", "start": "2025-01-20"},
+        {"rx": "P-MARGARET-RX4", "entered_as": "Norvasc 5 mg", "start": "2025-03-04"},
+        {"rx": "P-MARGARET-RX5", "entered_as": "Lasix 20 mg", "start": "2025-05-12"},
+        {"rx": "P-MARGARET-RX6", "entered_as": "Oxybutynin 5 mg", "start": "2025-08-19"},
+        {"rx": "P-MARGARET-RX7", "entered_as": "Aricept 5 mg", "start": "2025-11-03"},
+        {"rx": "P-MARGARET-RX8", "entered_as": "Acetaminophen 500 mg as needed", "start": null}
+      ]
+    },
+    {
+      "id": "P-WALTER",
+      "name": "Walter (synthetic)",
+      "age": 84,
+      "blurb": "Transferred from another pharmacy. One start date is missing and one name is misspelled.",
+      "conditions": ["Heart failure", "Hypertension", "Gout", "Seasonal allergies"],
+      "meds": [
+        {"rx": "P-WALTER-RX1", "entered_as": "Furosemide 40 mg", "start": "2021-06-01"},
+        {"rx": "P-WALTER-RX2", "entered_as": "Amlodipine 10 mg", "start": "2023-02-10"},
+        {"rx": "P-WALTER-RX3", "entered_as": "Hydrochlorothiazide 12.5 mg", "start": "2024-02-01"},
+        {"rx": "P-WALTER-RX4", "entered_as": "Allopurinol 100 mg", "start": "2024-09-15"},
+        {"rx": "P-WALTER-RX5", "entered_as": "Lisinopril 10 mg", "start": "2025-04-10"},
+        {"rx": "P-WALTER-RX6", "entered_as": "Tessalon Perles 100 mg", "start": null},
+        {"rx": "P-WALTER-RX7", "entered_as": "Zyrtecc 10mg", "start": "2025-09-01"}
+      ]
+    },
+    {
+      "id": "P-ROSA",
+      "name": "Rosa (synthetic)",
+      "age": 72,
+      "blurb": "New complaint: ankle swelling. Her GP is considering a water pill.",
+      "conditions": ["Hypertension", "Hypothyroidism"],
+      "meds": [
+        {"rx": "P-ROSA-RX1", "entered_as": "Levothyroxine 75 mcg", "start": "2018-05-01"},
+        {"rx": "P-ROSA-RX2", "entered_as": "Atorvastatin 10 mg", "start": "2021-01-10"},
+        {"rx": "P-ROSA-RX3", "entered_as": "Vitamin D3 1000 units", "start": "2022-03-01"},
+        {"rx": "P-ROSA-RX4", "entered_as": "Amlodipine 10 mg", "start": "2026-09-15"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+cascade_id,index_class_id,adverse_effect_id,adverse_effect_label,marker_class_id,source_id,source_locator,note
+K1,CCB,edema,Peripheral edema,LOOP,T,1,
+K2,LOOP,ui,Urinary incontinence,ANTIMUSC,T,2,
+K3,CHEI,ui,Urinary incontinence,ANTIMUSC,T,3,
+K4,ANTIMUSC,cog,Cognitive impairment,CHEI,T,4,

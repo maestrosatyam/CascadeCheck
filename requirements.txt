@@ -1,0 +1,7 @@
+# Only runtime dependency. Binary wheels exist for Linux x86_64/aarch64, macOS x86_64/arm64, Windows x64 (CPython >= 3.9, abi3).
+relate-db==1.6.0 \
+    --hash=sha256:d2c6f8e14dac275214d35dec4e72100a2d3368dddacdfb0c7e99486131bff317 \
+    --hash=sha256:91b99d0d72f37fb76faff5d93dd7cb9767987da945c3a2817dc810b12dd80c8f \
+    --hash=sha256:c1c6cb3302603332b143637b3f1fb7131b420ea6cff926abe6252064d6e58bb2 \
+    --hash=sha256:303f616148e134159bbfd300ef27103ffc6660539b9fa86add4cec05c02c6d73 \
+    --hash=sha256:8190439c987cd8bfb4ef117ad7155d28371714d80f5093ad0f895eac36fce92a

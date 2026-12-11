@@ -1,0 +1,24 @@
+cascade_id,index_class_id,adverse_effect_id,adverse_effect_label,marker_class_id,source_id,source_locator,note
+TC01,CCB,EFF_PERIPHERAL_EDEMA,Peripheral edema,DIURETIC,THINKCASCADES_2022,"Table 3, Cardiovascular System, row 1 of 9",Also PIPC_2025 Table 1 row 5. SAVAGE_2020 quantified the loop-diuretic form of this cascade.
+TC02,DIURETIC,EFF_URINARY_INCONTINENCE,Urinary incontinence,OAB_MED,THINKCASCADES_2022,"Table 3, Cardiovascular System, row 2 of 9",Source says 'Diuretic' (no subclass); loop and thiazide diuretics are members. Also PIPC_2025 Table 1 row 8.
+TC03,ANTIPSYCHOTIC,EFF_EXTRAPYRAMIDAL_SYMPTOMS,Extrapyramidal symptoms,ANTIPARKINSONIAN,THINKCASCADES_2022,"Table 3, Central Nervous System, row 3 of 9",Effect as published is extrapyramidal symptoms (includes drug-induced parkinsonism). Also PIPC_2025 Table 1 row 18.
+TC04,BENZODIAZEPINE,EFF_COGNITIVE_IMPAIRMENT,Cognitive impairment,ANTIDEMENTIA,THINKCASCADES_2022,"Table 3, Central Nervous System, row 4 of 9",Marker as published: cholinesterase inhibitor or memantine. PIPC_2025 Table 1 row 23 lists the same cascade with marker cholinesterase inhibitor.
+TC05,BENZODIAZEPINE,EFF_AGITATION_BZD,Paradoxical agitation or agitation secondary to withdrawal,ANTIPSYCHOTIC,THINKCASCADES_2022,"Table 3, Central Nervous System, row 5 of 9",Not on the PIPC_2025 list.
+TC06,SSRI_SNRI,EFF_INSOMNIA,Insomnia,SLEEP_AGENT,THINKCASCADES_2022,"Table 3, Central Nervous System, row 6 of 9","Sleep agent examples in source: benzodiazepines, benzodiazepine receptor agonists, sedating antidepressant, melatonin. Not on the PIPC_2025 list."
+TC07,NSAID,EFF_HYPERTENSION,Hypertension,ANTIHYPERTENSIVE,THINKCASCADES_2022,"Table 3, Musculoskeletal System, row 7 of 9",Also PIPC_2025 Table 1 row 53.
+TC08,URINARY_ANTICHOLINERGIC,EFF_COGNITIVE_IMPAIRMENT,Cognitive impairment,ANTIDEMENTIA,THINKCASCADES_2022,"Table 3, Urogenital System, row 8 of 9",Consolidates urinary anticholinergic and OAB antimuscarinic cascades (Table 2 footnote c). Not on the PIPC_2025 list.
+TC09,ALPHA1_BLOCKER,EFF_ORTHOSTATIC_HYPOTENSION_DIZZINESS,"Orthostatic hypotension, dizziness",VESTIBULAR_SEDATIVE,THINKCASCADES_2022,"Table 3, Urogenital System, row 9 of 9","Marker examples in source: betahistine, antihistamines, benzodiazepines. PIPC_2025 Table 1 row 56 calls the marker vestibular suppressant."
+PI01,ACE_INHIBITOR,EFF_COUGH,Cough,COUGH_REMEDY,PIPC_2025,"Table 1, Cardiovascular system (Drug Class), row 1 of 65",PIPC gives no examples for 'cough remedy'; we restrict members to ATC R05 cough/expectorant agents.
+PI02,BETA_BLOCKER,EFF_DEPRESSION,Depression,ANTIDEPRESSANT,PIPC_2025,"Table 1, Cardiovascular system (Drug Class), row 3 of 65","Source qualifier: particularly lipophilic beta-blockers, e.g. propranolol."
+PI03,CCB,EFF_CONSTIPATION,Constipation,LAXATIVE,PIPC_2025,"Table 1, Cardiovascular system (Drug Class), row 6 of 65",
+PI04,DIURETIC,EFF_GOUT_HYPERURICEMIA,Gout or hyperuricemia,ANTIGOUT,PIPC_2025,"Table 1, Cardiovascular system (Drug Class), row 7 of 65",Source says 'Diuretic' (no thiazide qualifier).
+PI05,ANTIPSYCHOTIC,EFF_HYPERGLYCEMIA,Hyperglycemia,ANTIHYPERGLYCEMIC,PIPC_2025,"Table 1, Central nervous system (Drug Class), row 22 of 65",
+PI06,CHOLINESTERASE_INHIBITOR,EFF_URINARY_INCONTINENCE,Urinary incontinence,OAB_MED,PIPC_2025,"Table 1, Central nervous system (Drug Class), row 24 of 65",
+PI07,CHOLINESTERASE_INHIBITOR,EFF_INSOMNIA,Insomnia,SLEEP_AGENT,PIPC_2025,"Table 1, Central nervous system (Drug Class), row 25 of 65",
+PI08,DOPAMINERGIC_ANTIPARKINSONIAN,EFF_PSYCHOSIS_HALLUCINATIONS,"Psychotic symptoms, hallucinations",ANTIPSYCHOTIC,PIPC_2025,"Table 1, Central nervous system (Drug Class), row 30 of 65",
+PI09,GABAPENTINOID,EFF_PERIPHERAL_EDEMA,Peripheral edema,DIURETIC,PIPC_2025,"Table 1, Central nervous system (Drug Class), row 31 of 65",
+PI10,SSRI_SNRI,EFF_URINARY_INCONTINENCE,Urinary incontinence,OAB_MED,PIPC_2025,"Table 1, Central nervous system (Drug Class), row 32 of 65",
+PI11,TCA,EFF_COGNITIVE_IMPAIRMENT,Cognitive impairment,CHOLINESTERASE_INHIBITOR,PIPC_2025,"Table 1, Central nervous system (Drug Class), row 33 of 65",Marker as published is cholinesterase inhibitor (memantine not named).
+PI12,TCA,EFF_URINARY_INCONTINENCE,Urinary incontinence,OAB_MED,PIPC_2025,"Table 1, Central nervous system (Drug Class), row 35 of 65",
+PI13,ANTIDOPAMINERGIC_ANTIEMETIC,EFF_EXTRAPYRAMIDAL_SYMPTOMS,Extrapyramidal symptoms,ANTIPARKINSONIAN,PIPC_2025,"Table 1, Gastrointestinal system (Drug Class), row 46 of 65",
+PI14,CORTICOSTEROID,EFF_HYPERTENSION,Hypertension,ANTIHYPERTENSIVE,PIPC_2025,"Table 1, Miscellaneous system (Drug Class), row 61 of 65",Source says corticosteroid; we restrict members to systemic glucocorticoids (ATC H02AB).

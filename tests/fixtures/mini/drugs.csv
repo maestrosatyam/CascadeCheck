@@ -1,0 +1,5 @@
+drug_id,generic_name,brand_aliases,class_ids,atc_code
+amlodipine,amlodipine,Norvasc,CCB,C08CA01
+furosemide,furosemide,Lasix,LOOP,C03CA01
+oxybutynin,oxybutynin,Ditropan,ANTIMUSC,G04BD04
+donepezil,donepezil,Aricept,CHEI,N06DA02

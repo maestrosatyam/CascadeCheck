@@ -1,0 +1,28 @@
+class_id,label,description_short,classification_source
+CCB,Calcium channel blocker,Blocks L-type calcium channels; used for hypertension and angina.,WHO ATC C08
+DIURETIC,Diuretic,"Loop, thiazide/thiazide-like and potassium-sparing diuretics.",WHO ATC C03
+OAB_MED,Overactive bladder medication,Drugs for urinary frequency and incontinence (antimuscarinics and beta-3 agonists).,WHO ATC G04BD
+URINARY_ANTICHOLINERGIC,Urinary anticholinergic (bladder antimuscarinic),Antimuscarinic drugs for overactive bladder.,WHO ATC G04BD antimuscarinic members (examples per ThinkCascades Table 2)
+ANTIPSYCHOTIC,Antipsychotic,"Dopamine-antagonist antipsychotics, first and second generation.",WHO ATC N05A (excluding lithium N05AN)
+ANTIPARKINSONIAN,Antiparkinsonian agent,Anticholinergic and dopaminergic anti-Parkinson drugs.,WHO ATC N04
+DOPAMINERGIC_ANTIPARKINSONIAN,Dopaminergic antiparkinsonian agent,"Levodopa, dopamine agonists and other dopaminergic agents.",WHO ATC N04B
+BENZODIAZEPINE,Benzodiazepine,"GABA-A positive modulators used as anxiolytics, hypnotics or anticonvulsants.",WHO ATC N05BA; N05CD; N03AE
+ANTIDEMENTIA,Cholinesterase inhibitor or memantine,Anti-dementia drugs: anticholinesterases and memantine.,WHO ATC N06DA; N06DX01
+CHOLINESTERASE_INHIBITOR,Cholinesterase inhibitor,Anticholinesterases used for dementia.,WHO ATC N06DA
+SSRI_SNRI,SSRI/SNRI,Selective serotonin or serotonin-norepinephrine reuptake inhibitor antidepressants.,WHO ATC N06AB; N06AX16; N06AX21; N06AX23
+SLEEP_AGENT,Sleep agent,"Hypnotics and sedating agents used for insomnia, per ThinkCascades examples.",Membership per ThinkCascades Table 3 examples; codes WHO ATC N05CD; N05CF; N05CH01; N05BA; N03AE01; N06AX05; N06AX11; N06AA12
+NSAID,Nonsteroidal anti-inflammatory drug,Non-steroidal anti-inflammatory and antirheumatic products.,WHO ATC M01A
+ANTIHYPERTENSIVE,Antihypertensive,Drugs used to lower blood pressure.,WHO ATC C02; C03AA; C03BA; C07; C08; C09 (loop and potassium-sparing diuretics excluded)
+ALPHA1_BLOCKER,Alpha-1 receptor blocker,Alpha-adrenoreceptor antagonists used for BPH or hypertension.,WHO ATC G04CA; C02CA
+VESTIBULAR_SEDATIVE,Vestibular sedative / suppressant,"Antihistamines, betahistine and benzodiazepines used for dizziness or vertigo.",Membership per ThinkCascades Table 3 examples; codes WHO ATC N07CA01; R06AE05; R06AA11; R06AD02; N05BA; N05CD; N03AE01
+ACE_INHIBITOR,ACE inhibitor,Angiotensin-converting enzyme inhibitors.,WHO ATC C09AA
+COUGH_REMEDY,Cough remedy,Cough suppressants and expectorants.,WHO ATC R05 (R05CA; R05DA; R05DB)
+ANTIGOUT,Anti-gout agent,Urate-lowering and anti-inflammatory gout preparations.,WHO ATC M04A
+LAXATIVE,Laxative,Drugs for constipation.,WHO ATC A06A
+GABAPENTINOID,Gabapentinoid,Alpha-2-delta ligands used for neuropathic pain and seizures.,WHO ATC N02BF
+TCA,Tricyclic antidepressant,Non-selective monoamine reuptake inhibitor antidepressants.,WHO ATC N06AA
+ANTIDOPAMINERGIC_ANTIEMETIC,Antidopaminergic antiemetic,Dopamine-antagonist drugs used for nausea and vomiting.,"Members per ThinkCascades Table 2 examples (metoclopramide, prochlorperazine); codes WHO ATC A03FA01; N05AB04"
+CORTICOSTEROID,Systemic corticosteroid,Systemic glucocorticoids.,WHO ATC H02AB
+BETA_BLOCKER,Beta-blocker,Beta-adrenergic blocking agents.,WHO ATC C07
+ANTIDEPRESSANT,Antidepressant,All antidepressant drug classes.,WHO ATC N06A
+ANTIHYPERGLYCEMIC,Antihyperglycemic,"Drugs used in diabetes, including insulins.",WHO ATC A10

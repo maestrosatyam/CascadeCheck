@@ -1,0 +1,6 @@
+{"patients":[{"id":"P1","name":"Test (synthetic)","age":79,"conditions":["x","y"],"meds":[
+{"rx":"P1-RX1","entered_as":"Norvasc 5 mg","start":"2025-03-01"},
+{"rx":"P1-RX2","entered_as":"Lasix 40mg daily","start":"2025-05-10"},
+{"rx":"P1-RX3","entered_as":"oxybutynin 5 mg","start":"2025-08-02"},
+{"rx":"P1-RX4","entered_as":"Aricept","start":"2025-11-20"},
+{"rx":"P1-RX5","entered_as":"Zyrtecc 10mg","start":null}]}]}

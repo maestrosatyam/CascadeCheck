@@ -1,0 +1,5 @@
+class_id,label,description_short,classification_source
+CCB,Calcium channel blocker,,C08
+LOOP,Loop diuretic,,C03C
+ANTIMUSC,Bladder antimuscarinic,,G04BD
+CHEI,Cholinesterase inhibitor,,N06DA

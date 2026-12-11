@@ -1,0 +1,135 @@
+{
+ "store": "data/cascadecheck.rl",
+ "relate_version": "1.6.0",
+ "python": "3.12.3",
+ "platform": "Linux-7.0.0-48-generic-x86_64-with-glibc2.43",
+ "cold_start_seconds_all_patients_new_process": 0.21,
+ "patients": [
+  {
+   "patient": "P-MARGARET",
+   "medicines": 8,
+   "unchecked": 0,
+   "side_effect_list_flags": 8,
+   "order_blind_pair_lookup": 5,
+   "time_consistent_links": 4,
+   "date_needed": 0,
+   "ruled_out_by_order": 1,
+   "chains": 1,
+   "longest_chain_medicines": 5,
+   "loops": 1,
+   "analysis_ms_warm": 15.4
+  },
+  {
+   "patient": "P-WALTER",
+   "medicines": 7,
+   "unchecked": 1,
+   "side_effect_list_flags": 7,
+   "order_blind_pair_lookup": 5,
+   "time_consistent_links": 3,
+   "date_needed": 1,
+   "ruled_out_by_order": 1,
+   "chains": 1,
+   "longest_chain_medicines": 3,
+   "loops": 0,
+   "analysis_ms_warm": 19.7
+  },
+  {
+   "patient": "P-ROSA",
+   "medicines": 4,
+   "unchecked": 0,
+   "side_effect_list_flags": 2,
+   "order_blind_pair_lookup": 0,
+   "time_consistent_links": 0,
+   "date_needed": 0,
+   "ruled_out_by_order": 0,
+   "chains": 0,
+   "longest_chain_medicines": 0,
+   "loops": 0,
+   "analysis_ms_warm": 5.1
+  }
+ ],
+ "graph": {
+  "nodes": [
+   {
+    "label": "Alias",
+    "n": 224
+   },
+   {
+    "label": "Cascade",
+    "n": 23
+   },
+   {
+    "label": "Drug",
+    "n": 100
+   },
+   {
+    "label": "DrugClass",
+    "n": 27
+   },
+   {
+    "label": "Effect",
+    "n": 14
+   },
+   {
+    "label": "Meta",
+    "n": 1
+   },
+   {
+    "label": "Patient",
+    "n": 3
+   },
+   {
+    "label": "Rx",
+    "n": 19
+   },
+   {
+    "label": "Source",
+    "n": 5
+   }
+  ],
+  "relationships": [
+   {
+    "type": "CAN_CAUSE",
+    "n": 23
+   },
+   {
+    "type": "CITED_IN",
+    "n": 23
+   },
+   {
+    "type": "HAS_RX",
+    "n": 19
+   },
+   {
+    "type": "INDEX_CLASS",
+    "n": 23
+   },
+   {
+    "type": "IN_CLASS",
+    "n": 142
+   },
+   {
+    "type": "MARKER_CLASS",
+    "n": 23
+   },
+   {
+    "type": "NAME_OF",
+    "n": 224
+   },
+   {
+    "type": "OFTEN_TREATED_WITH",
+    "n": 23
+   },
+   {
+    "type": "OF_DRUG",
+    "n": 18
+   },
+   {
+    "type": "VIA",
+    "n": 23
+   }
+  ],
+  "revision": 0
+ },
+ "note": "Synthetic patients. Controls: (1) flat side-effect list per drug; (2) order-blind lookup of published index/marker class pairs. Cascade Check = same published pairs, required to be connected through the shared adverse effect AND time-ordered by stored start dates."
+}
