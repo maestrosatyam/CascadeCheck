@@ -6,7 +6,7 @@
 
 ![Margaret's five-medicine cascade chain](docs/screenshot-chain.png)
 
-## Why it matters
+## Use case
 
 Older adults take many medicines from many clinicians, and medicines cause harm:
 
@@ -21,6 +21,8 @@ A **prescribing cascade** is one way that harm compounds. A side effect of drug 
 - **Already catalogued.** Expert consensus lists name the cascades that matter [10]. The prevalence study concludes: *"Practical tools are needed to assist prescribers"* [5].
 
 **What Cascade Check does about it.** It turns those published lists into a graph. Then, for one patient's medication list, it traces the **time-ordered paths** where a later medicine *may* be treating an earlier one's side effect. That includes multi-step chains and loops, and every hop is cited. A side-effect list or a drug-pair checker can't show those paths. The output is a set of questions for the prescriber, prepared before a medication review or before a new prescription.
+
+**Which relationships matter.** A cascade is a path, not a pair: *prescription → drug → drug class → can cause → adverse effect → often treated with → drug class → drug → later prescription*, where both middle edges come from the same published cascade and the second prescription starts after the first. Joining those hops end to end gives chains, and a path back to its start gives a loop.
 
 **Who it's for:** a pharmacist or clinician preparing a medication review, such as the annual comprehensive medication review that Medicare Part D plans must offer eligible patients [11].
 
